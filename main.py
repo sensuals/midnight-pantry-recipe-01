@@ -1,28 +1,28 @@
 import os
 
-# Midnight pantry rescue card: one pot, cupboard staples, exact ratios.
-CARD = """ONE-POT PASTA E CECI (1 cook, 16 min)
+# Midnight pantry rescue card: crisp spam rice, exact ratios, one pan.
+CARD = """CRISPY SPAM RICE, JAMMY EGG (1 cook, 12 min, 1 pan)
+Salty, crisp, steaming.
 
 PANTRY
-80g ditalini or small shells; 240g canned chickpeas, drained,
-liquid kept; 1 tbsp olive oil; 2 garlic cloves, sliced;
-1 tbsp tomato paste; 1/2 tsp dried rosemary, crushed;
-1/2 tsp chili flakes; 400ml water; 1/2 tsp salt;
-1 tsp vinegar; 1/4 tsp black pepper; 15g grated parmesan.
+100g canned spam, cut in 1cm cubes; 250g microwave rice pouch;
+1 egg; 2 tbsp oil, divided; 1 tsp soy sauce; 1 tsp sugar;
+1/2 tsp chili flakes; 1 tsp sesame oil; 1 tbsp mayonnaise;
+1 tsp vinegar; 1/4 tsp black pepper. No added salt.
 
 METHOD
-1. Medium heat: oil, garlic, rosemary and chili 60 sec,
-until fragrant and garlic is pale gold.
-2. Stir in tomato paste; fry 2 min until brick-red and sweet.
-3. Add chickpeas, their liquid, water and salt. Mash a third
-of the chickpeas against the pot; simmer 3 min.
-4. Add pasta; simmer 7-8 min, stirring often, until just
-tender and the soup coats a spoon. Splash in water if tight.
-5. Off heat: vinegar, pepper, parmesan. Rest 2 min;
-it thickens as it sits.
+1. Medium-high: 1 tbsp oil, spam in one layer, 4 min, turning
+once, until deep brown and crisp. Lift out.
+2. Same pan, remaining oil. Squeeze pouch to break clumps, tip
+rice in, spread flat. Leave 2 min for a crisp bottom.
+3. Drizzle soy and sugar over rice; toss 60 sec until glossy.
+Return spam, scatter chili, toss 30 sec more.
+4. Push rice aside, crack in egg, cover pan 2 min: set white,
+jammy yolk. Off heat: sesame oil, pepper, mayo loosened
+with vinegar in ribbons. Break yolk over everything.
 
-PRO TIP: Cook the pasta in the soup, not beside it. Its starch
-plus mashed chickpeas make a creamy broth with no cream.
+PRO TIP: Sugar last, not first: it caramelises on hot rice
+in 60 seconds; earlier, it burns before the spam crisps.
 """
 
 os.makedirs("/output", exist_ok=True)
